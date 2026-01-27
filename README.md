@@ -1,1 +1,1 @@
-luckfox-aura
+#Temporary storage of the Luckfox images
